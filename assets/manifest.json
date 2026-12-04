@@ -1,0 +1,1199 @@
+{
+ "version": 3,
+ "note": "각 항목은 file → temp → fallback 순서로 불러옵니다. 외부 이미지를 file 경로에 넣으면 자동으로 우선 적용됩니다.",
+ "images": {
+  "hero": {
+   "file": "external/hero_sheet.png",
+   "temp": "sprites/hero.png",
+   "atlas": "sprites/hero.json",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle_d": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "idle_u": {
+      "row": 1,
+      "frames": 4,
+      "fps": 4
+     },
+     "idle_s": {
+      "row": 2,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk_d": {
+      "row": 3,
+      "frames": 6,
+      "fps": 10
+     },
+     "walk_u": {
+      "row": 4,
+      "frames": 6,
+      "fps": 10
+     },
+     "walk_s": {
+      "row": 5,
+      "frames": 6,
+      "fps": 10
+     },
+     "atk_d": {
+      "row": 6,
+      "frames": 4,
+      "fps": 14,
+      "loop": false
+     },
+     "atk_u": {
+      "row": 7,
+      "frames": 4,
+      "fps": 14,
+      "loop": false
+     },
+     "atk_s": {
+      "row": 8,
+      "frames": 4,
+      "fps": 14,
+      "loop": false
+     },
+     "skill": {
+      "row": 9,
+      "frames": 5,
+      "fps": 14,
+      "loop": false
+     },
+     "dash": {
+      "row": 10,
+      "frames": 3,
+      "fps": 14
+     },
+     "hurt": {
+      "row": 11,
+      "frames": 2,
+      "fps": 10,
+      "loop": false
+     },
+     "death": {
+      "row": 12,
+      "frames": 6,
+      "fps": 8,
+      "loop": false
+     }
+    }
+   }
+  },
+  "hero_t": {
+   "file": "external/hero_awaken_sheet.png",
+   "grid": "hero",
+   "alias": "hero"
+  },
+  "hero_legend": {
+   "file": "external/hero_gauntlet_legend.png"
+  },
+  "wolf": {
+   "file": "external/mon_wolf.png",
+   "temp": "sprites/hero.png",
+   "atlas": "sprites/hero.json",
+   "grid": {
+    "frame": [
+     64,
+     48
+    ],
+    "pivot": [
+     32,
+     44
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5
+     },
+     "run": {
+      "row": 1,
+      "frames": 6,
+      "fps": 12
+     },
+     "bite": {
+      "row": 2,
+      "frames": 4,
+      "fps": 12,
+      "loop": false
+     },
+     "hurt": {
+      "row": 3,
+      "frames": 2,
+      "fps": 10,
+      "loop": false
+     },
+     "death": {
+      "row": 4,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+     }
+    }
+   }
+  },
+  "boss.fenri": {
+   "file": "external/boss_fenri.png",
+   "grid": {
+    "frame": [
+     160,
+     112
+    ],
+    "pivot": [
+     80,
+     104
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 5
+     },
+     "run": {
+      "row": 1,
+      "frames": 6,
+      "fps": 12
+     },
+     "bite": {
+      "row": 2,
+      "frames": 5,
+      "fps": 14,
+      "loop": false
+     },
+     "charge": {
+      "row": 3,
+      "frames": 4,
+      "fps": 14
+     },
+     "roar": {
+      "row": 4,
+      "frames": 5,
+      "fps": 10,
+      "loop": false
+     },
+     "enrage": {
+      "row": 5,
+      "frames": 4,
+      "fps": 8
+     },
+     "hurt": {
+      "row": 6,
+      "frames": 2,
+      "fps": 10,
+      "loop": false
+     },
+     "death": {
+      "row": 7,
+      "frames": 8,
+      "fps": 8,
+      "loop": false
+     }
+    }
+   },
+   "fallback": "wolfScaled"
+  },
+  "boss.fenri_enrage": {
+   "file": "external/boss_fenri_enrage.png",
+   "grid": "boss.fenri"
+  },
+  "art.gwiwang": {
+   "file": "portraits/gwiwang_full.jpg"
+  },
+  "hero.ironblood": {
+   "file": "external/ironblood_sheet.png",
+   "grid": "hero"
+  },
+  "hero.ironblood_t": {
+   "file": "external/ironblood_awaken_sheet.png",
+   "grid": "hero"
+  },
+  "art.ironblood": {
+   "file": "external/ironblood_full.png",
+   "temp": "external/npc_guild.png"
+  },
+  "portrait.ironblood_n": {
+   "file": "external/ironblood_portrait_n.png",
+   "temp": "portraits/npc_guild.png"
+  },
+  "portrait.ironblood_t": {
+   "file": "external/ironblood_portrait_t.png",
+   "fallback": "alias:portrait.ironblood_n"
+  },
+  "icon.equip.ironblood.greatsword": {
+   "file": "external/icons/ironblood_greatsword.png",
+   "temp": "icons/ironblood/greatsword.svg"
+  },
+  "icon.equip.ironblood.plate": {
+   "file": "external/icons/ironblood_plate.png",
+   "temp": "icons/ironblood/plate.svg"
+  },
+  "icon.skill.ironblood.p_n": {
+   "file": "external/icons/ironblood_p_n.png",
+   "temp": "icons/ironblood/p.svg"
+  },
+  "icon.skill.ironblood.p_t": {
+   "file": "external/icons/ironblood_p_t.png",
+   "temp": "icons/ironblood/p.svg"
+  },
+  "icon.skill.ironblood.a_n": {
+   "file": "external/icons/ironblood_a_n.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.skill.ironblood.a_t": {
+   "file": "external/icons/ironblood_a_t.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.skill.ironblood.q_n": {
+   "file": "external/icons/ironblood_q_n.png",
+   "temp": "icons/ironblood/q.svg"
+  },
+  "icon.skill.ironblood.q_t": {
+   "file": "external/icons/ironblood_q_t.png",
+   "temp": "icons/ironblood/q.svg"
+  },
+  "icon.skill.ironblood.w_n": {
+   "file": "external/icons/ironblood_w_n.png",
+   "temp": "icons/ironblood/w.svg"
+  },
+  "icon.skill.ironblood.w_t": {
+   "file": "external/icons/ironblood_w_t.png",
+   "temp": "icons/ironblood/w.svg"
+  },
+  "icon.skill.ironblood.e_n": {
+   "file": "external/icons/ironblood_e_n.png",
+   "temp": "icons/ironblood/e.svg"
+  },
+  "icon.skill.ironblood.e_t": {
+   "file": "external/icons/ironblood_e_t.png",
+   "temp": "icons/ironblood/e.svg"
+  },
+  "icon.skill.ironblood.r_n": {
+   "file": "external/icons/ironblood_r_n.png",
+   "temp": "icons/ironblood/r.svg"
+  },
+  "icon.skill.ironblood.r_t": {
+   "file": "external/icons/ironblood_r_t.png",
+   "temp": "icons/ironblood/r.svg"
+  },
+  "icon.legend.holy_sword": {
+   "file": "external/icons/ironblood_holy_sword.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.legend.holy_sword_s": {
+   "file": "external/icons/ironblood_holy_sword_s.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.sword_judgment": {
+   "file": "external/icons/ironblood_sword_judgment.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.legend.sword_judgment_s": {
+   "file": "external/icons/ironblood_sword_judgment_s.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.immortal_guard": {
+   "file": "external/icons/ironblood_immortal_guard.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.legend.immortal_guard_s": {
+   "file": "external/icons/ironblood_immortal_guard_s.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.doomsday": {
+   "file": "external/icons/ironblood_doomsday.png",
+   "fallback": "alias:icon.equip.ironblood.greatsword"
+  },
+  "icon.legend.doomsday_s": {
+   "file": "external/icons/ironblood_doomsday_s.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "hero.arca": {
+   "file": "external/arca_sheet.png",
+   "grid": "hero"
+  },
+  "hero.arca_t": {
+   "file": "external/arca_awaken_sheet.png",
+   "grid": "hero"
+  },
+  "art.arca": {
+   "file": "external/arca_full.png",
+   "temp": "icons/arca/mage.svg"
+  },
+  "portrait.arca_n": {
+   "file": "external/arca_portrait_n.png",
+   "temp": "icons/arca/mage.svg"
+  },
+  "portrait.arca_t": {
+   "file": "external/arca_portrait_t.png",
+   "temp": "icons/arca/mage.svg"
+  },
+  "icon.equip.arca.staff": {
+   "file": "external/icons/arca_staff.png",
+   "temp": "icons/arca/staff.svg"
+  },
+  "icon.equip.arca.robe": {
+   "file": "external/icons/arca_robe.png",
+   "temp": "icons/arca/robe.svg"
+  },
+  "icon.skill.arca.p_n": {
+   "file": "external/icons/arca_p_n.png",
+   "temp": "icons/arca/p.svg"
+  },
+  "icon.skill.arca.p_t": {
+   "file": "external/icons/arca_p_t.png",
+   "temp": "icons/arca/p.svg"
+  },
+  "icon.skill.arca.a_n": {
+   "file": "external/icons/arca_a_n.png",
+   "temp": "icons/arca/a.svg"
+  },
+  "icon.skill.arca.a_t": {
+   "file": "external/icons/arca_a_t.png",
+   "temp": "icons/arca/a.svg"
+  },
+  "icon.skill.arca.q_n": {
+   "file": "external/icons/arca_q_n.png",
+   "temp": "icons/arca/q.svg"
+  },
+  "icon.skill.arca.q_t": {
+   "file": "external/icons/arca_q_t.png",
+   "temp": "icons/arca/q.svg"
+  },
+  "icon.skill.arca.w_n": {
+   "file": "external/icons/arca_w_n.png",
+   "temp": "icons/arca/w.svg"
+  },
+  "icon.skill.arca.w_t": {
+   "file": "external/icons/arca_w_t.png",
+   "temp": "icons/arca/w.svg"
+  },
+  "icon.skill.arca.e_n": {
+   "file": "external/icons/arca_e_n.png",
+   "temp": "icons/arca/e.svg"
+  },
+  "icon.skill.arca.e_t": {
+   "file": "external/icons/arca_e_t.png",
+   "temp": "icons/arca/e.svg"
+  },
+  "icon.skill.arca.r_n": {
+   "file": "external/icons/arca_r_n.png",
+   "temp": "icons/arca/r.svg"
+  },
+  "icon.skill.arca.r_t": {
+   "file": "external/icons/arca_r_t.png",
+   "temp": "icons/arca/r.svg"
+  },
+  "icon.legend.event_horizon": {
+   "file": "external/icons/arca_event_horizon.png",
+   "temp": "icons/arca/q.svg"
+  },
+  "icon.legend.event_horizon_s": {
+   "file": "external/icons/arca_event_horizon_s.png",
+   "temp": "icons/arca/q.svg"
+  },
+  "icon.legend.infinite_tome": {
+   "file": "external/icons/arca_infinite_tome.png",
+   "temp": "icons/arca/p.svg"
+  },
+  "icon.legend.infinite_tome_s": {
+   "file": "external/icons/arca_infinite_tome_s.png",
+   "temp": "icons/arca/p.svg"
+  },
+  "icon.legend.time_sovereign": {
+   "file": "external/icons/arca_time_sovereign.png",
+   "temp": "icons/arca/e.svg"
+  },
+  "icon.legend.time_sovereign_s": {
+   "file": "external/icons/arca_time_sovereign_s.png",
+   "temp": "icons/arca/e.svg"
+  },
+  "icon.legend.starfall": {
+   "file": "external/icons/arca_starfall.png",
+   "temp": "icons/arca/r.svg"
+  },
+  "icon.legend.starfall_s": {
+   "file": "external/icons/arca_starfall_s.png",
+   "temp": "icons/arca/r.svg"
+  },
+  "icon.skill.heukyeong.a_n": {
+   "file": "external/icons/shadow_a_n.png"
+  },
+  "icon.skill.heukyeong.a_t": {
+   "file": "external/icons/shadow_a_t.png"
+  },
+  "icon.equip.heukyeong.armor": {
+   "file": "external/icons/shadow_armor.png"
+  },
+  "icon.equip.heukyeong.daggers": {
+   "file": "external/icons/shadow_daggers.png"
+  },
+  "icon.skill.heukyeong.e_n": {
+   "file": "external/icons/shadow_e_n.png"
+  },
+  "icon.skill.heukyeong.e_t": {
+   "file": "external/icons/shadow_e_t.png"
+  },
+  "icon.legend.endless_night": {
+   "file": "external/icons/shadow_endless_night.png"
+  },
+  "icon.legend.endless_night_s": {
+   "file": "external/icons/shadow_endless_night_s.png"
+  },
+  "icon.legend.moon_execution": {
+   "file": "external/icons/shadow_moon_execution.png"
+  },
+  "icon.legend.moon_execution_s": {
+   "file": "external/icons/shadow_moon_execution_s.png"
+  },
+  "icon.skill.heukyeong.p_n": {
+   "file": "external/icons/shadow_p_n.png"
+  },
+  "icon.skill.heukyeong.p_t": {
+   "file": "external/icons/shadow_p_t.png"
+  },
+  "icon.legend.phantom_blades": {
+   "file": "external/icons/shadow_phantom_blades.png"
+  },
+  "icon.legend.phantom_blades_s": {
+   "file": "external/icons/shadow_phantom_blades_s.png"
+  },
+  "icon.skill.heukyeong.q_n": {
+   "file": "external/icons/shadow_q_n.png"
+  },
+  "icon.skill.heukyeong.q_t": {
+   "file": "external/icons/shadow_q_t.png"
+  },
+  "icon.skill.heukyeong.r_n": {
+   "file": "external/icons/shadow_r_n.png"
+  },
+  "icon.skill.heukyeong.r_t": {
+   "file": "external/icons/shadow_r_t.png"
+  },
+  "icon.legend.shadow_domain": {
+   "file": "external/icons/shadow_shadow_domain.png"
+  },
+  "icon.legend.shadow_domain_s": {
+   "file": "external/icons/shadow_shadow_domain_s.png"
+  },
+  "icon.skill.heukyeong.w_n": {
+   "file": "external/icons/shadow_w_n.png"
+  },
+  "icon.skill.heukyeong.w_t": {
+   "file": "external/icons/shadow_w_t.png"
+  },
+  "hero.heukyeong_t": {
+   "file": "external/shadow_awaken_sheet.png",
+   "grid": "hero"
+  },
+  "art.heukyeong": {
+   "file": "external/shadow_full.png"
+  },
+  "portrait.heukyeong_n": {
+   "file": "external/shadow_portrait_n.png"
+  },
+  "portrait.heukyeong_t": {
+   "file": "external/shadow_portrait_t.png"
+  },
+  "hero.heukyeong": {
+   "file": "external/shadow_sheet.png",
+   "grid": "hero"
+  },
+  "portrait.hero_n": {
+   "file": "external/portrait_hero_n.png",
+   "temp": "portraits/hero_n.png"
+  },
+  "portrait.hero_t": {
+   "file": "external/portrait_hero_t.png",
+   "temp": "portraits/hero_t.png"
+  },
+  "npc.sheet.smith": {
+   "file": "external/npc_smith_sheet.png",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10
+     },
+     "hammer": {
+      "row": 2,
+      "frames": 6,
+      "fps": 10
+     },
+     "heat": {
+      "row": 3,
+      "frames": 4,
+      "fps": 6
+     },
+     "inspect": {
+      "row": 4,
+      "frames": 4,
+      "fps": 5
+     }
+    }
+   }
+  },
+  "npc.sheet.chief": {
+   "file": "external/npc_chief_sheet.png",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10
+     },
+     "talk": {
+      "row": 2,
+      "frames": 4,
+      "fps": 5
+     }
+    }
+   }
+  },
+  "npc.sheet.shop": {
+   "file": "external/npc_shop_sheet.png",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10
+     },
+     "talk": {
+      "row": 2,
+      "frames": 4,
+      "fps": 5
+     }
+    }
+   }
+  },
+  "npc.sheet.alch": {
+   "file": "external/npc_alch_sheet.png",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10
+     },
+     "talk": {
+      "row": 2,
+      "frames": 4,
+      "fps": 5
+     }
+    }
+   }
+  },
+  "npc.sheet.guild": {
+   "file": "external/npc_guild_sheet.png",
+   "grid": {
+    "frame": [
+     96,
+     96
+    ],
+    "pivot": [
+     48,
+     90
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 4,
+      "fps": 4
+     },
+     "walk": {
+      "row": 1,
+      "frames": 6,
+      "fps": 10
+     },
+     "talk": {
+      "row": 2,
+      "frames": 4,
+      "fps": 5
+     }
+    }
+   }
+  },
+  "npc.sheet.guard": {
+   "file": "external/npc_guard_sheet.png",
+   "grid": {
+    "frame": [
+     48,
+     64
+    ],
+    "pivot": [
+     24,
+     62
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 2,
+      "fps": 1.5
+     },
+     "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 7
+     },
+     "look": {
+      "row": 2,
+      "frames": 2,
+      "fps": 2
+     }
+    }
+   }
+  },
+  "npc.sheet.villagerA": {
+   "file": "external/npc_villager_a.png",
+   "grid": {
+    "frame": [
+     48,
+     64
+    ],
+    "pivot": [
+     24,
+     62
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 2,
+      "fps": 1.5
+     },
+     "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 7
+     },
+     "look": {
+      "row": 2,
+      "frames": 2,
+      "fps": 2
+     }
+    }
+   }
+  },
+  "npc.sheet.villagerB": {
+   "file": "external/npc_villager_b.png",
+   "grid": {
+    "frame": [
+     48,
+     64
+    ],
+    "pivot": [
+     24,
+     62
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 2,
+      "fps": 1.5
+     },
+     "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 7
+     },
+     "look": {
+      "row": 2,
+      "frames": 2,
+      "fps": 2
+     }
+    }
+   }
+  },
+  "npc.sheet.villagerC": {
+   "file": "external/npc_villager_c.png",
+   "grid": {
+    "frame": [
+     48,
+     64
+    ],
+    "pivot": [
+     24,
+     62
+    ],
+    "anims": {
+     "idle": {
+      "row": 0,
+      "frames": 2,
+      "fps": 1.5
+     },
+     "walk": {
+      "row": 1,
+      "frames": 4,
+      "fps": 7
+     },
+     "look": {
+      "row": 2,
+      "frames": 2,
+      "fps": 2
+     }
+    }
+   }
+  },
+  "npc.chief": {
+   "file": "external/npc_chief.png",
+   "fallback": "nameCard",
+   "label": "촌장 에드릭"
+  },
+  "npc.smith": {
+   "file": "external/npc_smith.png",
+   "temp": "portraits/npc_smith.png",
+   "fallback": "nameCard",
+   "label": "대장장이 바르크"
+  },
+  "npc.shop": {
+   "file": "external/npc_shop.png",
+   "temp": "portraits/npc_shop.png",
+   "fallback": "nameCard",
+   "label": "잡화상 리네"
+  },
+  "npc.alch": {
+   "file": "external/npc_alch.png",
+   "temp": "portraits/npc_alch.png",
+   "fallback": "nameCard",
+   "label": "연금술사 세라"
+  },
+  "npc.guild": {
+   "file": "external/npc_guild.png",
+   "temp": "portraits/npc_guild.png",
+   "fallback": "nameCard",
+   "label": "길드 교관 하론"
+  },
+  "npc.sprite.chief": {
+   "file": "external/npc_chief_sprite.png",
+   "pivot": [32, 83]
+  },
+  "npc.sprite.smith": {
+   "file": "external/npc_smith_sprite.png",
+   "pivot": [29, 83]
+  },
+  "npc.sprite.shop": {
+   "file": "external/npc_shop_sprite.png",
+   "pivot": [34, 83]
+  },
+  "npc.sprite.alch": {
+   "file": "external/npc_alch_sprite.png",
+   "pivot": [33, 83]
+  },
+  "npc.sprite.guild": {
+   "file": "external/npc_guild_sprite.png",
+   "pivot": [33, 83]
+  },
+  "scene.chief": {
+   "file": "external/interior_chief.png",
+   "temp": "scenes/intro.jpg",
+   "rect": [
+    40,
+    0,
+    860,
+    560
+   ]
+  },
+  "scene.smith": {
+   "file": "external/interior_smith.png",
+   "temp": "scenes/intro.jpg",
+   "rect": [
+    200,
+    640,
+    560,
+    460
+   ]
+  },
+  "scene.shop": {
+   "file": "external/interior_shop.png",
+   "temp": "scenes/intro.jpg",
+   "rect": [
+    0,
+    660,
+    440,
+    440
+   ]
+  },
+  "scene.alch": {
+   "file": "external/interior_alch.png",
+   "temp": "scenes/intro.jpg",
+   "rect": [
+    150,
+    700,
+    420,
+    380
+   ]
+  },
+  "scene.guild": {
+   "file": "external/interior_guild.png",
+   "temp": "scenes/intro.jpg",
+   "rect": [
+    520,
+    720,
+    421,
+    420
+   ]
+  },
+  "scene.title": {
+   "file": "scenes/intro.jpg"
+  },
+  "icon.skill.p_n": {
+   "file": "external/icons/skill_p_n.png",
+   "temp": "icons/skills/p_n.png"
+  },
+  "icon.skill.p_t": {
+   "file": "external/icons/skill_p_t.png",
+   "temp": "icons/skills/p_t.png"
+  },
+  "icon.skill.q_n": {
+   "file": "external/icons/skill_q_n.png",
+   "temp": "icons/skills/q_n.png"
+  },
+  "icon.skill.q_t": {
+   "file": "external/icons/skill_q_t.png",
+   "temp": "icons/skills/q_t.png"
+  },
+  "icon.skill.w_n": {
+   "file": "external/icons/skill_w_n.png",
+   "temp": "icons/skills/w_n.png"
+  },
+  "icon.skill.w_t": {
+   "file": "external/icons/skill_w_t.png",
+   "temp": "icons/skills/w_t.png"
+  },
+  "icon.skill.e_n": {
+   "file": "external/icons/skill_e_n.png",
+   "temp": "icons/skills/e_n.png"
+  },
+  "icon.skill.e_t": {
+   "file": "external/icons/skill_e_t.png",
+   "temp": "icons/skills/e_t.png"
+  },
+  "icon.skill.r_n": {
+   "file": "external/icons/skill_r_n.png",
+   "temp": "icons/skills/r_n.png"
+  },
+  "icon.skill.r_t": {
+   "file": "external/icons/skill_r_t.png",
+   "temp": "icons/skills/r_t.png"
+  },
+  "icon.skill.thousand_q": {
+   "file": "external/icons/skill_thousand_q.png",
+   "fallback": "alias:icon.skill.q_t"
+  },
+  "icon.skill.moment_q": {
+   "file": "external/icons/skill_moment_q.png",
+   "fallback": "alias:icon.skill.q_t"
+  },
+  "icon.skill.cleave_q": {
+   "file": "external/icons/skill_cleave_q.png",
+   "fallback": "alias:icon.skill.q_t"
+  },
+  "icon.skill.eternal_r": {
+   "file": "external/icons/skill_eternal_r.png",
+   "fallback": "alias:icon.skill.r_t"
+  },
+  "icon.equip.weapon": {
+   "file": "external/icons/equip_weapon.png",
+   "temp": "icons/equip/weapon.png"
+  },
+  "icon.equip.head": {
+   "file": "external/icons/equip_head.png",
+   "temp": "icons/equip/head.png"
+  },
+  "icon.equip.top": {
+   "file": "external/icons/equip_top.png",
+   "temp": "icons/equip/top.png"
+  },
+  "icon.equip.bottom": {
+   "file": "external/icons/equip_bottom.png",
+   "temp": "icons/equip/bottom.png"
+  },
+  "icon.equip.wraps": {
+   "file": "external/icons/equip_wraps.png",
+   "fallback": "alias:icon.equip.weapon"
+  },
+  "icon.equip.shoes": {
+   "file": "external/icons/equip_shoes.png",
+   "temp": "icons/equip/shoes.png"
+  },
+  "icon.equip.neck": {
+   "file": "external/icons/equip_neck.png",
+   "temp": "icons/equip/neck.png"
+  },
+  "icon.equip.ring": {
+   "file": "external/icons/equip_ring.png",
+   "temp": "icons/equip/ring.png"
+  },
+  "icon.equip.legend": {
+   "file": "external/icons/equip_legend_generic.png",
+   "temp": "icons/equip/legend.png"
+  },
+  "icon.legend.eternal": {
+   "file": "external/icons/legend_eternal.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.eternal_s": {
+   "file": "external/icons/legend_eternal_s.png",
+   "fallback": "alias:icon.equip.neck"
+  },
+  "icon.legend.thousand": {
+   "file": "external/icons/legend_thousand.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.thousand_s": {
+   "file": "external/icons/legend_thousand_s.png",
+   "fallback": "alias:icon.equip.ring"
+  },
+  "icon.legend.cleave": {
+   "file": "external/icons/legend_cleave.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.cleave_s": {
+   "file": "external/icons/legend_cleave_s.png",
+   "fallback": "alias:icon.equip.neck"
+  },
+  "icon.legend.moment": {
+   "file": "external/icons/legend_moment.png",
+   "fallback": "alias:icon.equip.legend"
+  },
+  "icon.legend.moment_s": {
+   "file": "external/icons/legend_moment_s.png",
+   "fallback": "alias:icon.equip.ring"
+  },
+  "icon.mat.iron": {
+   "file": "external/icons/item_iron.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.hide": {
+   "file": "external/icons/item_hide.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.ore": {
+   "file": "external/icons/item_ore.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.ess": {
+   "file": "external/icons/item_ess.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.fang": {
+   "file": "external/icons/item_fang.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.potion": {
+   "file": "external/icons/item_potion.png",
+   "fallback": "textTile"
+  },
+  "icon.mat.largePotion": {
+   "fallback": "alias:icon.mat.potion"
+  },
+  "icon.mat.upgradeStone": {
+   "fallback": "textTile"
+  },
+  "icon.mat.elixir": {
+   "file": "external/icons/item_elixir.png",
+   "fallback": "textTile"
+  },
+  "map.town.ground": {
+   "file": "external/map_town_ground.png",
+   "temp": "maps/town/ground.png"
+  },
+  "map.town.props": {
+   "file": "external/map_town_props.png",
+   "temp": "maps/town/props.png"
+  },
+  "map.field.ground": {
+   "file": "external/map_field_ground.png",
+   "temp": "maps/field/ground.png"
+  },
+  "map.field.props": {
+   "file": "external/map_field_props.png",
+   "temp": "maps/field/props.png"
+  },
+  "map.cave.ground": {
+   "file": "external/map_cave_ground.png",
+   "temp": "maps/cave/ground.png"
+  },
+  "map.cave.props": {
+   "file": "external/map_cave_props.png",
+   "temp": "maps/cave/props.png"
+  },
+  "prop.chest": {
+   "file": "external/prop_chest.png",
+   "temp": "props/chest.png"
+  },
+  "prop.chest_open": {
+   "file": "external/prop_chest_open.png",
+   "temp": "props/chest_open.png"
+  },
+  "prop.ore": {
+   "file": "external/prop_ore.png",
+   "temp": "props/ore.png"
+  },
+  "bld.chief": {
+   "file": "external/bld_chief.png",
+   "fallback": "inMap"
+  },
+  "bld.guild": {
+   "file": "external/bld_guild.png",
+   "fallback": "inMap"
+  },
+  "bld.smith": {
+   "file": "external/bld_smith.png",
+   "fallback": "inMap"
+  },
+  "bld.shop": {
+   "file": "external/bld_shop.png",
+   "fallback": "inMap"
+  },
+  "bld.alch": {
+   "file": "external/bld_alch.png",
+   "fallback": "inMap"
+  },
+  "fx.hit": {
+   "file": "external/fx_hit.png",
+   "grid": {
+    "frame": [
+     32,
+     32
+    ],
+    "pivot": [
+     16,
+     16
+    ],
+    "anims": {
+     "play": {
+      "row": 0,
+      "frames": 5,
+      "fps": 24,
+      "loop": false
+     }
+    }
+   },
+   "fallback": "code"
+  },
+  "fx.shockwave": {
+   "file": "external/fx_shockwave.png",
+   "grid": {
+    "frame": [
+     64,
+     32
+    ],
+    "pivot": [
+     32,
+     16
+    ],
+    "anims": {
+     "play": {
+      "row": 0,
+      "frames": 6,
+      "fps": 20,
+      "loop": false
+     }
+    }
+   },
+   "fallback": "code"
+  },
+  "hd2d.gwiwang.preview": {"file": "hd2d/gwiwang/gwiwang_turnaround_96.png"},
+  "hd2d.gwiwang.cutin": {"file": "hd2d/ui/v431/portraits/hanma_roar_reference.webp", "temp": "hd2d/gwiwang/ultimate_cutin_reference.png"},
+  "hd2d.gwiwang.base_candidate": {"file": "external/gwiwang_v421_base.png", "grid": "hero", "deferred": "gwiwang"},
+  "hd2d.gwiwang.base_candidate_t": {"file": "external/gwiwang_v421_base_awaken.png", "grid": "hero", "deferred": "gwiwang"},
+  "hd2d.gwiwang.motion": {
+    "file": "external/gwiwang_v42_combat.png",
+    "deferred": "gwiwang",
+    "grid": { "frame": [96, 96], "pivot": [48, 90], "anims": {
+     "a1_d": {"row": 0, "frames": 6, "fps": 1, "loop": false},
+     "a1_u": {"row": 1, "frames": 6, "fps": 1, "loop": false},
+     "a1_s": {"row": 2, "frames": 6, "fps": 1, "loop": false},
+     "a2_d": {"row": 3, "frames": 6, "fps": 1, "loop": false},
+     "a2_u": {"row": 4, "frames": 6, "fps": 1, "loop": false},
+     "a2_s": {"row": 5, "frames": 6, "fps": 1, "loop": false},
+     "a3_d": {"row": 6, "frames": 6, "fps": 1, "loop": false},
+     "a3_u": {"row": 7, "frames": 6, "fps": 1, "loop": false},
+     "a3_s": {"row": 8, "frames": 6, "fps": 1, "loop": false},
+     "q_d": {"row": 9, "frames": 6, "fps": 1, "loop": false},
+     "q_u": {"row": 10, "frames": 6, "fps": 1, "loop": false},
+     "q_s": {"row": 11, "frames": 6, "fps": 1, "loop": false},
+     "w1_d": {"row": 12, "frames": 6, "fps": 1, "loop": false},
+     "w1_u": {"row": 13, "frames": 6, "fps": 1, "loop": false},
+     "w1_s": {"row": 14, "frames": 6, "fps": 1, "loop": false},
+     "w2_d": {"row": 15, "frames": 6, "fps": 1, "loop": false},
+     "w2_u": {"row": 16, "frames": 6, "fps": 1, "loop": false},
+     "w2_s": {"row": 17, "frames": 6, "fps": 1, "loop": false},
+     "w3_d": {"row": 18, "frames": 6, "fps": 1, "loop": false},
+     "w3_u": {"row": 19, "frames": 6, "fps": 1, "loop": false},
+     "w3_s": {"row": 20, "frames": 6, "fps": 1, "loop": false},
+     "e_d": {"row": 21, "frames": 6, "fps": 1, "loop": false},
+     "e_u": {"row": 22, "frames": 6, "fps": 1, "loop": false},
+     "e_s": {"row": 23, "frames": 6, "fps": 1, "loop": false},
+     "r_d": {"row": 24, "frames": 6, "fps": 1, "loop": false},
+     "r_u": {"row": 25, "frames": 6, "fps": 1, "loop": false},
+     "r_s": {"row": 26, "frames": 6, "fps": 1, "loop": false}
+    } }
+   },
+  "hd2d.gwiwang.motion_t": {"file": "external/gwiwang_v42_combat_awaken.png", "grid": "hd2d.gwiwang.motion", "deferred": "gwiwang"}
+ }
+}
